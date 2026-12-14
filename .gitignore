@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML
+ml/datasets/raw/*
+ml/artifacts/*.pkl
+ml/artifacts/*.joblib
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
