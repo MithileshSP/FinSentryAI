@@ -1,0 +1,731 @@
+.spending-plan-page {
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.spending-plan-heading {
+  align-items: flex-end;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.spending-plan-heading .eyebrow {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.spending-plan-heading h1 {
+  color: #172033;
+  font-size: 26px;
+  margin: 7px 0;
+}
+
+.spending-plan-heading p {
+  color: #7a8798;
+  font-size: 12px;
+}
+
+.spending-plan-period {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  color: #526176;
+  display: flex;
+  flex: 0 0 auto;
+  font-size: 10px;
+  gap: 8px;
+  padding: 9px 11px;
+}
+
+.spending-plan-disclaimer {
+  align-items: flex-start;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+  color: #315a91;
+  display: flex;
+  gap: 9px;
+  margin-bottom: 15px;
+  padding: 11px 13px;
+}
+
+.spending-plan-disclaimer svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.spending-plan-disclaimer p {
+  color: #315a91;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.spending-plan-feedback,
+.spending-plan-warning {
+  align-items: center;
+  border-radius: 8px;
+  display: flex;
+  font-size: 11px;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+}
+
+.spending-plan-feedback.error {
+  background: #fff1f0;
+  color: #a52620;
+}
+
+.spending-plan-feedback.success {
+  background: #ecfdf3;
+  color: #18794e;
+}
+
+.spending-plan-warning {
+  background: #fff7e6;
+  color: #8a5a08;
+}
+
+.spending-plan-warning.pace-warning {
+  background: #fff1ed;
+  color: #b4442c;
+}
+
+.spending-plan-warning svg {
+  flex: 0 0 auto;
+}
+
+.safe-spend-card {
+  align-items: center;
+  background: linear-gradient(115deg, #173b70, #2563a6);
+  border-radius: 12px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  min-height: 145px;
+  padding: 23px 26px;
+}
+
+.safe-spend-card.over-plan {
+  background: linear-gradient(115deg, #773c32, #b34e3a);
+}
+
+.safe-spend-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.safe-spend-copy > span {
+  color: #d3e2f5;
+  font-size: 11px;
+}
+
+.safe-spend-copy > strong {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.safe-spend-copy > small {
+  color: #d3e2f5;
+  font-size: 10px;
+}
+
+.safe-spend-icon {
+  align-items: center;
+  background: #ffffff20;
+  border-radius: 12px;
+  display: flex;
+  height: 48px;
+  justify-content: center;
+  width: 48px;
+}
+
+.spending-plan-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+  margin-bottom: 15px;
+}
+
+.spending-plan-panel {
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 10px;
+  min-width: 0;
+  padding: 18px 20px;
+}
+
+.spending-plan-panel-heading {
+  align-items: center;
+  display: flex;
+  gap: 11px;
+  margin-bottom: 16px;
+  min-width: 0;
+}
+
+.spending-plan-panel-heading > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.spending-plan-panel-heading h2 {
+  color: #26354e;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.spending-plan-panel-heading p {
+  color: #7a8798;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.plan-panel-icon {
+  align-items: center;
+  background: #eef7f3;
+  border-radius: 8px;
+  color: #16835d;
+  display: flex;
+  flex: 0 0 auto;
+  height: 35px;
+  justify-content: center;
+  width: 35px;
+}
+
+.pace-icon {
+  background: #f1efff;
+  color: #6653bd;
+}
+
+.commitments-icon {
+  background: #fff5e8;
+  color: #b57923;
+}
+
+.recurring-icon {
+  background: #eef4ff;
+  color: #426db3;
+}
+
+.spending-plan-form {
+  display: grid;
+  gap: 13px;
+  grid-template-columns: 1fr 1fr auto;
+  margin-bottom: 17px;
+}
+
+.spending-plan-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.spending-plan-form label > span {
+  color: #475569;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.spending-plan-form label > small {
+  color: #8793a3;
+  font-size: 9px;
+  line-height: 1.4;
+  min-height: 25px;
+}
+
+.rupee-input {
+  align-items: center;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  display: flex;
+  min-height: 37px;
+  overflow: hidden;
+}
+
+.rupee-input:focus-within {
+  border-color: #3b82f6;
+  outline: 3px solid #dbeafe;
+}
+
+.rupee-input > span {
+  background: #f8fafc;
+  border-right: 1px solid #e8edf3;
+  color: #64748b;
+  font-size: 11px;
+  padding: 10px;
+}
+
+.rupee-input input {
+  border: 0;
+  color: #26364b;
+  font: inherit;
+  font-size: 11px;
+  min-width: 0;
+  outline: 0;
+  padding: 9px;
+  width: 100%;
+}
+
+.spending-plan-save {
+  align-items: center;
+  align-self: start;
+  display: inline-flex;
+  font-size: 10px;
+  gap: 6px;
+  justify-content: center;
+  min-height: 37px;
+  padding: 0 11px;
+  white-space: nowrap;
+}
+
+.spending-plan-save:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.spending-plan-breakdown {
+  border-top: 1px solid #edf1f6;
+  display: grid;
+  gap: 0;
+  padding-top: 8px;
+}
+
+.spending-plan-breakdown > div {
+  align-items: center;
+  border-bottom: 1px solid #f1f3f6;
+  color: #637187;
+  display: flex;
+  font-size: 10px;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 34px;
+}
+
+.spending-plan-breakdown strong {
+  color: #34445a;
+  flex: 0 0 auto;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.spending-plan-breakdown .breakdown-total {
+  border-bottom: 0;
+  color: #26354e;
+  font-weight: 650;
+  padding-top: 3px;
+}
+
+.spending-plan-breakdown .breakdown-total strong {
+  color: #1b5b97;
+  font-size: 12px;
+}
+
+.plan-formula {
+  color: #8793a3;
+  font-size: 9px !important;
+  line-height: 1.5;
+  margin-top: 7px;
+}
+
+.pace-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.pace-allowance {
+  background: #f7f9fc;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 18px;
+  padding: 12px;
+}
+
+.pace-allowance > span,
+.pace-projection > span {
+  color: #64748b;
+  font-size: 10px;
+}
+
+.pace-allowance > strong {
+  color: #26354e;
+  font-size: 20px;
+}
+
+.pace-allowance > small,
+.pace-projection > small,
+.consumption-block > small {
+  color: #8793a3;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.consumption-block {
+  margin-bottom: 17px;
+}
+
+.consumption-heading {
+  align-items: center;
+  color: #526176;
+  display: flex;
+  font-size: 10px;
+  justify-content: space-between;
+  margin-bottom: 7px;
+}
+
+.consumption-heading strong {
+  color: #34445a;
+  font-size: 11px;
+}
+
+.consumption-track {
+  background: #edf1f6;
+  border-radius: 8px;
+  height: 8px;
+  margin-bottom: 7px;
+  overflow: hidden;
+}
+
+.consumption-track span {
+  background: #5484dc;
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  transition: width 0.2s ease;
+}
+
+.consumption-track span.unsustainable {
+  background: #d36a45;
+}
+
+.pace-projection {
+  border-top: 1px solid #edf1f6;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.pace-projection > strong {
+  color: #34445a;
+  font-size: 16px;
+}
+
+.pace-alert {
+  align-items: flex-start;
+  background: #fff1ed;
+  border-radius: 7px;
+  color: #b4442c;
+  display: flex;
+  font-size: 10px;
+  gap: 7px;
+  line-height: 1.45;
+  margin-top: 12px;
+  padding: 9px;
+}
+
+.pace-alert svg {
+  flex: 0 0 auto;
+}
+
+.upcoming-panel {
+  margin-bottom: 12px;
+}
+
+.commitments-total {
+  color: #26354e;
+  flex: 0 0 auto;
+  font-size: 13px;
+}
+
+.commitment-list {
+  display: grid;
+}
+
+.commitment-row {
+  align-items: center;
+  border-top: 1px solid #eff2f6;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 9px minmax(100px, 1fr) minmax(120px, 1fr) auto;
+  min-height: 39px;
+}
+
+.commitment-dot {
+  background: #e5a84b;
+  border-radius: 50%;
+  height: 7px;
+  width: 7px;
+}
+
+.commitment-row > strong {
+  color: #435168;
+  font-size: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.commitment-row > span:nth-child(3) {
+  color: #8793a3;
+  font-size: 9px;
+}
+
+.commitment-row > b {
+  color: #34445a;
+  font-size: 10px;
+}
+
+.commitment-empty,
+.spending-plan-loading {
+  color: #8793a3;
+  font-size: 10px;
+  padding: 9px 0 2px;
+}
+
+.recurring-intelligence-panel {
+  margin-bottom: 12px;
+}
+
+.recurring-summary-count {
+  background: #f1f5f9;
+  border-radius: 20px;
+  color: #526176;
+  flex: 0 0 auto;
+  font-size: 9px;
+  padding: 6px 9px;
+}
+
+.recurring-alert-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 9px 46px;
+}
+
+.recurring-alert-summary span {
+  background: #f8fafc;
+  border: 1px solid #edf1f6;
+  border-radius: 20px;
+  color: #64748b;
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.recurring-payment-list {
+  display: grid;
+}
+
+.recurring-payment-row {
+  align-items: center;
+  border-top: 1px solid #eff2f6;
+  display: grid;
+  gap: 11px;
+  grid-template-columns: 30px minmax(130px, 1fr) minmax(120px, 0.9fr) minmax(95px, auto) auto;
+  min-height: 65px;
+  padding: 9px 0;
+}
+
+.recurring-payment-icon {
+  align-items: center;
+  background: #f3f6fb;
+  border-radius: 8px;
+  color: #6681a6;
+  display: flex;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+
+.recurring-payment-main,
+.recurring-payment-dates,
+.recurring-payment-amount {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.recurring-payment-main strong,
+.recurring-payment-amount strong {
+  color: #34445a;
+  font-size: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recurring-payment-main span,
+.recurring-payment-dates span,
+.recurring-payment-dates small {
+  color: #8793a3;
+  font-size: 9px;
+}
+
+.recurring-payment-dates strong {
+  color: #526176;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.recurring-payment-amount > span {
+  font-size: 9px;
+}
+
+.amount-increase {
+  color: #b4442c;
+}
+
+.amount-decrease {
+  color: #16835d;
+}
+
+.recurring-payment-status {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recurring-status {
+  border-radius: 20px;
+  font-size: 8px;
+  padding: 5px 7px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.recurring-status.forgotten {
+  background: #fff1ed;
+  color: #b4442c;
+}
+
+.recurring-status.increased {
+  background: #fff7e6;
+  color: #8a5a08;
+}
+
+.recurring-status.active {
+  background: #ecfdf3;
+  color: #18794e;
+}
+
+.recurring-method-note {
+  border-top: 1px solid #edf1f6;
+  color: #8793a3;
+  font-size: 9px !important;
+  line-height: 1.5;
+  margin-top: 9px;
+  padding-top: 9px;
+}
+
+.spending-plan-method {
+  color: #8793a3;
+  font-size: 9px !important;
+  line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+  .spending-plan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .spending-plan-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .spending-plan-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .spending-plan-save {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .commitment-row {
+    grid-template-columns: 9px minmax(70px, 1fr) auto;
+  }
+
+  .commitment-row > span:nth-child(3) {
+    grid-column: 2;
+    grid-row: 2;
+    padding-bottom: 8px;
+  }
+
+  .commitment-row > b {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+
+  .recurring-payment-row {
+    grid-template-columns: 30px minmax(0, 1fr) auto;
+    row-gap: 6px;
+  }
+
+  .recurring-payment-icon {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .recurring-payment-main {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .recurring-payment-dates {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .recurring-payment-amount {
+    align-items: flex-end;
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .recurring-payment-status {
+    align-items: flex-end;
+    flex-direction: row;
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .recurring-alert-summary {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 450px) {
+  .spending-plan-form {
+    grid-template-columns: 1fr;
+  }
+
+  .spending-plan-save {
+    grid-column: auto;
+  }
+
+  .spending-plan-panel {
+    padding: 15px;
+  }
+
+  .safe-spend-card {
+    padding: 19px;
+  }
+
+  .safe-spend-copy > strong {
+    font-size: 27px;
+  }
+}
