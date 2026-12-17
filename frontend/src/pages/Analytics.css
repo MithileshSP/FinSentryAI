@@ -1,0 +1,151 @@
+.analytics-page {
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.analytics-page .eyebrow {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+}
+
+.analytics-page h1 {
+  color: #172033;
+  font-size: 27px;
+  margin: 7px 0;
+}
+
+.analytics-intro {
+  color: #7a8798;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.analytics-summary-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.analytics-summary-card {
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-left: 3px solid #3b82f6;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 16px 18px;
+}
+
+.analytics-summary-card > span {
+  color: #718096;
+  font-size: 11px;
+}
+
+.analytics-summary-card > strong {
+  color: #1e293b;
+  font-size: 23px;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.analytics-summary-card > small {
+  color: #8793a3;
+  font-size: 10px;
+}
+
+.summary-income {
+  border-left-color: #1aa779;
+}
+
+.summary-expense {
+  border-left-color: #dc7a38;
+}
+
+.summary-refunds {
+  border-left-color: #7c5cce;
+}
+
+.summary-net {
+  border-left-color: #2563eb;
+}
+
+.transfer-exclusion-card {
+  align-items: center;
+  background: #f7f9fc;
+  border: 1px solid #e4e9f0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 18px;
+}
+
+.transfer-exclusion-card > div:first-child,
+.transfer-exclusion-total {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.transfer-exclusion-card > div:first-child strong {
+  color: #34445a;
+  font-size: 12px;
+}
+
+.transfer-exclusion-card > div:first-child span,
+.transfer-exclusion-total span {
+  color: #7a8798;
+  font-size: 10px;
+}
+
+.transfer-exclusion-total {
+  align-items: flex-end;
+  flex: 0 0 auto;
+}
+
+.transfer-exclusion-total strong {
+  color: #34445a;
+  font-size: 15px;
+}
+
+.analytics-summary-note {
+  color: #8793a3;
+  font-size: 10px;
+  margin-top: 12px;
+}
+
+.analytics-loading {
+  color: #7a8798;
+  font-size: 12px;
+  padding: 35px 0;
+}
+
+.analytics-error {
+  background: #fff1f0;
+  border-radius: 8px;
+  color: #a52620;
+  font-size: 12px;
+  padding: 11px 13px;
+}
+
+@media (max-width: 950px) {
+  .analytics-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .analytics-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .transfer-exclusion-card {
+    align-items: flex-start;
+  }
+}

@@ -3,6 +3,7 @@ import { NavLink } from "react-router-dom";
 import {
   LayoutDashboard,
   ArrowLeftRight,
+  ClipboardCheck,
   ChartNoAxesCombined,
   Wallet,
   ShieldAlert,
@@ -13,6 +14,7 @@ import {
 const navigation = [
   { name: "Dashboard", path: "/", icon: LayoutDashboard },
   { name: "Transactions", path: "/transactions", icon: ArrowLeftRight },
+  { name: "Review Inbox", path: "/review", icon: ClipboardCheck },
   { name: "Analytics", path: "/analytics", icon: ChartNoAxesCombined },
   { name: "Budgets", path: "/budgets", icon: Wallet },
   { name: "Risk Alerts", path: "/risk-alerts", icon: ShieldAlert },
